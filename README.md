@@ -231,7 +231,7 @@ Required Python packages:
 
 ## Remote User Dashboard
 
-![Remote User Dashboard](Screenshots/remote_user_dashboard.png)
+![Remote User Dashboard](Screenshots/Remote_user_dashboard.png)
 
 ## Student Details Page
 
